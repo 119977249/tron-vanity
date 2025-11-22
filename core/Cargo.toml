@@ -1,0 +1,18 @@
+[package]
+name = "core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rand = "0.8"
+k256 = { version = "0.13", features = ["arithmetic"] }
+sha3 = "0.10"
+bs58 = "0.5"
+rayon = "1.10"
+crossbeam-channel = "0.5"
+thiserror = "1.0"
+time = { version = "0.3", features = ["macros"] }
+sha2 = "0.10"
+num_cpus = "1.16"
+hex = "0.4"
+

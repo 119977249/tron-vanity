@@ -1,0 +1,17 @@
+[package]
+name = "gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+core = { path = "../core" }
+eframe = { version = "0.27", default-features = false, features = ["glow"] }
+egui = "0.27"
+rfd = "0.14"
+num_cpus = "1.16"
+crossbeam-channel = "0.5"
+
+[[bin]]
+name = "tron-vanity-gui"
+path = "src/main.rs"
+
